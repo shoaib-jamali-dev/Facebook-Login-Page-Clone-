@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container{
+    display: flex;
+    height: 100vh;
+
+}
+
+
+.left-side{
+    position: relative;
+    flex-basis: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 2.5rem;
+    height: 100vh;
+}
+.fa-facebook {
+  color: #1877f2;
+  font-size: 60px;
+}
+
+.img{
+    position: absolute;
+    transform: scale(0.5);
+    left: -35%;
+    top: -30%;
+}
+
+
+.quote{
+    position: absolute;
+    bottom: 2%;
+}
+span{
+    color: #1877f2;
+}
+
+h1{
+    font-family: sans-serif;
+    font-size: 3.5rem;
+}
+
+.right-side{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-basis: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+
+
+.first{
+    font-family: sans-serif;
+    font-size: 20px;
+    transform: translateX(-85%);
+    margin-bottom: 5px;
+}
+
+input{
+    outline: none;
+     width: 500px;
+    height: 60px;
+    border: none;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 17px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+button{
+    width: 500px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.login{
+    color: #fff;
+    background-color: #1877f2;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+.forget{
+    border: none;
+    background-color: transparent;
+    font-size: 15px;
+    margin-top: 5px;
+    border-radius: 25px;
+}
+
+
+.new{
+    background-color: transparent;
+    border: 2px solid #1877f2;
+    color: #1877f2;
+    border-radius: 25px;
+    margin-top: 50px;
+}
+.end{
+    margin-top: 5px;
+    color: #1877f2;
+    font-size: 15px;
+}
+
+
+.new:hover , .forget:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
