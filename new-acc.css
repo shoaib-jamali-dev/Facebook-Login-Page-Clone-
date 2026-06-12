@@ -103,3 +103,8 @@ a{
     text-decoration: none;
     color: black;
 }
+
+.email-container , .pass-container , .name , .btn-container {
+    margin-top: 20px;
+}
+

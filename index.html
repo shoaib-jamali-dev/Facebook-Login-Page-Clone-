@@ -3,36 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign Up</title>
-    <link rel="stylesheet" href="style.css">
+    <title>New Acc Page</title>
+    <link rel="stylesheet" href="new-acc.css">
 </head>
 <body>
-    <div class="container">
-           <section class="left-side">
-        <i class="fa-brands fa-facebook"></i>
+   <div class="container">
+     <i class="fa-solid fa-angle-left"></i>
+     <p class="end"> <i class="fa-brands fa-meta"></i> Meta</p>
+     <h2>Get started on Facebook</h2>
+     <p>Create an account to connect with friends, family and communities of people who share your interests.</p>
 
-        <div class="img">
-            <img src="https://static.xx.fbcdn.net/rsrc.php/yB/r/83zWJdc6PJI.webp" alt="">
+     <div class="name">
+        <h3>Name</h3>
+        <div class="name-input">
+        <input type="text" placeholder="first name" id="firstName">
+        <input type="text" placeholder="last name" id="lastName">
+        </div>
+     </div>
+     <div class="DOB">
+        <h3>Date of Birth</h3>
+        <div class="dob-input">
+            <select name="Day" id="day" >
+                <option disabled selected>Day</option>
+                <option value="1" >1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select>
+            <select name="Year" id="month" >
+                <option disabled selected >Month</option>
+                <option value="Oct" >Oct</option>
+                <option value="Nov">Nov</option>
+                <option value="Dec">Dec</option>
+            </select>
+            <select name="Day" id="year" >
+                <option disabled selected>Year</option>
+                <option value="2026">2026</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+            </select>
+        </div>
         </div>
 
-        <div class="quote">
-              <h1>Explore <br> the things <br> <span>you love</span> .</h1>
+        <div class="gender">
+            <h3>Gender</h3>
+             <select name="Day" id="gender" >
+                <option disabled selected>Gender</option>
+                <option value="Male">Male</option>
+                <option  value="Female">Female</option>
+            </select>
         </div>
-    </section>
 
-    <section class="right-side">
-            <p class="first"><strong>Log in to Facebook</strong></p>
-        <input type="text" placeholder="Email Address or Phone Number">
-        <input type="password" placeholder="password">
+        <div class="email-container">
+            <h3>Email Address or Mobile Number</h3>
+            <input class="in-email" id="email" type="text" placeholder="Email Address or Mobile Number">
+            <p>You may receive notifications from us. <div class="blue">Learn we ask for your contact information
+            </div></p>
+        </div>
+        <div class="pass-container">
+            <h3>Password</h3>
+            <input class="in-pass" type="password" placeholder="Password" id="pass">
+            <p>People who use our service may have uploaded your <br>contact information to Facebook <div class="blue">Learn More</div></p>
+        </div>
+        
+        <p>By tapping Submit, you agree to create an account and to Facebook's</p>
 
-        <button class="login">Log in </button>
-        <button class="forget">Forgetten password?</button>
-        <button class="new"><a href="newacc.html">Create a new Account</a></button>
-        <p class="end"> <i class="fa-brands fa-meta"></i> Meta</p>
-  
-    </section>
-    </div>
+        <div class="btn-container">
+         <button class="Submit" onclick="submitHandler()">Submit</button>
+        <button class="already"><a href="login.html">I already have account</a></button>
+        </div>
+   </div>
 
     <script src="https://kit.fontawesome.com/4bec302a8d.js" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
 </body>
 </html>
